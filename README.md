@@ -1,4 +1,4 @@
-# v3-news
+# V³ Aware
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,157 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-v3-news is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://v3.news/
+V³ Aware provides global awareness through a news aggregation platform that curates events from multiple sources, offering alternative perspectives with full citations. It aims to deliver comprehensive coverage of world events, allowing users to explore the impact across countries and topics, fostering informed understanding.
+
+**Areas:** Company
+
+## V³ Aware on APIs.io
+
+Everything profiled for V³ Aware is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/v3-news/](https://apis.io/providers/v3-news/)** — or go straight to one of the APIs or properties below.
+
+### APIs (33)
+
+- [V³ Aware Admin API](https://apis.io/apis/v3-news/v3-news-admin-api/) — The admin API from V³ Aware, for admin.
+- [V³ Aware Admin Notifications API](https://apis.io/apis/v3-news/v3-news-admin-notifications-api/) — The admin-notifications API from V³ Aware, for admin-notifications.
+- [V³ Aware Billing API](https://apis.io/apis/v3-news/v3-news-billing-api/) — The billing API from V³ Aware, for billing.
+- [V³ Aware Billing Apple API](https://apis.io/apis/v3-news/v3-news-billing-apple-api/) — The billing-apple API from V³ Aware, for billing-apple.
+- [V³ Aware Billing Google API](https://apis.io/apis/v3-news/v3-news-billing-google-api/) — The billing-google API from V³ Aware, for billing-google.
+- [V³ Aware Briefs API](https://apis.io/apis/v3-news/v3-news-briefs-api/) — The briefs API from V³ Aware, for briefs.
+- [V³ Aware Calendar API](https://apis.io/apis/v3-news/v3-news-calendar-api/) — The calendar API from V³ Aware, for calendar.
+- [V³ Aware Categories API](https://apis.io/apis/v3-news/v3-news-categories-api/) — The categories API from V³ Aware, for categories.
+- [V³ Aware Changelog API](https://apis.io/apis/v3-news/v3-news-changelog-api/) — The changelog API from V³ Aware, for changelog.
+- [V³ Aware Chat API](https://apis.io/apis/v3-news/v3-news-chat-api/) — The chat API from V³ Aware, for chat.
+- [V³ Aware Countries API](https://apis.io/apis/v3-news/v3-news-countries-api/) — The countries API from V³ Aware, for countries.
+- [V³ Aware Decisions API](https://apis.io/apis/v3-news/v3-news-decisions-api/) — The decisions API from V³ Aware, for decisions.
+- [V³ Aware Entities API](https://apis.io/apis/v3-news/v3-news-entities-api/) — The entities API from V³ Aware, for entities.
+- [V³ Aware Events API](https://apis.io/apis/v3-news/v3-news-events-api/) — The events API from V³ Aware, for events.
+- [V³ Aware Field Notes API](https://apis.io/apis/v3-news/v3-news-field-notes-api/) — The field-notes API from V³ Aware, for field-notes.
+- [V³ Aware Health API](https://apis.io/apis/v3-news/v3-news-health-api/) — The Health API from V³ Aware, for health.
+- [V³ Aware Map API](https://apis.io/apis/v3-news/v3-news-map-api/) — The map API from V³ Aware, for map.
+- [V³ Aware MCP Internal API](https://apis.io/apis/v3-news/v3-news-mcp-internal-api/) — The mcp-internal API from V³ Aware, for mcp-internal.
+- [V³ Aware Me API](https://apis.io/apis/v3-news/v3-news-me-api/) — The me API from V³ Aware, for me.
+- [V³ Aware Members API](https://apis.io/apis/v3-news/v3-news-members-api/) — The members API from V³ Aware, for members.
+- [V³ Aware Movers API](https://apis.io/apis/v3-news/v3-news-movers-api/) — The movers API from V³ Aware, for movers.
+- [V³ Aware Notifications API](https://apis.io/apis/v3-news/v3-news-notifications-api/) — The notifications API from V³ Aware, for notifications.
+- [V³ Aware Ops API](https://apis.io/apis/v3-news/v3-news-ops-api/) — The ops API from V³ Aware, for ops.
+- [V³ Aware Ready API](https://apis.io/apis/v3-news/v3-news-ready-api/) — The Ready API from V³ Aware, for ready.
+- [V³ Aware Risk API](https://apis.io/apis/v3-news/v3-news-risk-api/) — The risk API from V³ Aware, for risk.
+- [V³ Aware Search API](https://apis.io/apis/v3-news/v3-news-search-api/) — The search API from V³ Aware, for search.
+- [V³ Aware Shortlinks API](https://apis.io/apis/v3-news/v3-news-shortlinks-api/) — The shortlinks API from V³ Aware, for shortlinks.
+- [V³ Aware Signals API](https://apis.io/apis/v3-news/v3-news-signals-api/) — The signals API from V³ Aware, for signals.
+- [V³ Aware Sources API](https://apis.io/apis/v3-news/v3-news-sources-api/) — The sources API from V³ Aware, for sources.
+- [V³ Aware Specialized Agents API](https://apis.io/apis/v3-news/v3-news-specialized-agents-api/) — The specialized-agents API from V³ Aware, for specialized-agents.
+- [V³ Aware Telemetry API](https://apis.io/apis/v3-news/v3-news-telemetry-api/) — The telemetry API from V³ Aware, for telemetry.
+- [V³ Aware Themes API](https://apis.io/apis/v3-news/v3-news-themes-api/) — The themes API from V³ Aware, for themes.
+- [V³ Aware Weekly API](https://apis.io/apis/v3-news/v3-news-weekly-api/) — The weekly API from V³ Aware, for weekly.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [V³ Aware Agentic Access](https://apis.io/agentic-access/v3-news/v3-news-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [ChangelogCreate](https://apis.io/schemas/v3-news/v3-news-changelog-create/)
+- [ChangelogUpdate](https://apis.io/schemas/v3-news/v3-news-changelog-update/)
+- [FollowCreate](https://apis.io/schemas/v3-news/v3-news-follow-create/)
+- [ManualSendIn](https://apis.io/schemas/v3-news/v3-news-manual-send-in/)
+- [PerspectivesPayload](https://apis.io/schemas/v3-news/v3-news-perspectives-payload/)
+- [ValidateReceiptRequest](https://apis.io/schemas/v3-news/v3-news-validate-receipt-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [V3 News Context](https://apis.io/jsonld/v3-news/v3-news-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [V³ Aware API Rules](https://apis.io/rules/v3-news/v3-news-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [V³ Aware Domain Security](https://apis.io/security/v3-news/v3-news-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://v3.news/)
+- [Pricing](https://v3.news/pricing)
+- [Sign up](https://v3.news/sign-up)
+- [Support](https://v3.news/support)
+- [Changelog](https://v3.news/changelog)
+- [Terms of service](https://v3.news/terms)
+- [Privacy policy](https://v3.news/privacy)
+
+## API Evangelist rating
+
+**Kin Score 40.5** — developing · rubric 0.30.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 64.3 |
+| Contract quality | 59.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 4.8 |
+| Access clarity | 36.2 |
+
+**Agent readiness 29.2** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/v3-news/](https://apis.io/providers/v3-news/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for V³ Aware: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/v3-news/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
